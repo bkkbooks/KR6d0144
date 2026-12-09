@@ -12,8 +12,8 @@ body:
       下', id: KR6d0144_T_001b-juan-start, juan_n: 001b, jhead: '釋禪波羅蜜次第法門卷第一之
 
       下'}
-  - {type: 其他, offset: 19, content: 4 辨禪波羅蜜詮次, id: KR6d0144_T_001b-mulu-1, level: '1'}
-  - {type: 其他, offset: 1786, content: 5 簡禪波羅蜜法心, id: KR6d0144_T_001b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 19, content: 4 辨禪波羅蜜詮次, id: KR6d0144_T_001b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1786, content: 5 簡禪波羅蜜法心, id: KR6d0144_T_001b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5227, content: 釋禪波羅蜜次第法門卷第一之下, id: KR6d0144_T_001b-juan-end, juan_n: 001b, jhead: 釋禪波羅蜜次第法門卷第一之下}
 metadata:
   title: 釋禪波羅蜜次第法門
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1916.xml
     old_id: T46n1916
-hash: sha256:b2408b3aa8c89b0916e630c2eb272e6bf6e43ad3f7e069ef5afa115a1716aab5
+hash: sha256:921ba8aae81962a58e557d15238aea9c4c63dfb0012d6debbcb221c275100b36

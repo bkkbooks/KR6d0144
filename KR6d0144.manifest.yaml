@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6d0144/v1
 canonical_location: https://kanripo.org/bkk/KR6d0144/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 釋禪波羅蜜次第法門
   identifiers:
-    alt_id:
-    - T46n1916
+    krp: KR6d0144
+    cbeta: T46n1916
+    cbeta_old_id: T46n1916
+    authorityid: CA0003109
+    json_key: T1916
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1916.xml
@@ -15,269 +18,132 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 大
-  label: 大
-  source_xml_id: wit.orig
-- short: 金藏乙-CB
-  label: 金藏乙-CB
-  source_xml_id: wit1
-- short: T
+- {short: 大, label: 大, source_xml_id: wit.orig}
+- {short: 金藏乙-CB, label: 金藏乙-CB, source_xml_id: wit1}
 assets:
   parts:
-  - {seq: 0, filename: KR6d0144_000.yaml, hash: 'sha256:a0aba3f0393c1450b55732b1a8df3358f14ae0fbf7682ee0668d13601045c1e3'}
-  - {seq: 2, filename: KR6d0144_002.yaml, hash: 'sha256:6896ebcc7f193c180c8a848dbf0d88f59c3c5d32f6f36a7330b4ef57dbc8021f'}
-  - {seq: 3, filename: KR6d0144_003.yaml, hash: 'sha256:d2878c80dbb6632147ffcc2bb3974928d40bc19206596794ccac481ca10f82e9'}
-  - {seq: 2, filename: KR6d0144_002.yaml, hash: 'sha256:6896ebcc7f193c180c8a848dbf0d88f59c3c5d32f6f36a7330b4ef57dbc8021f'}
-  - {seq: 5, filename: KR6d0144_005.yaml, hash: 'sha256:a631fb9925d3ba2bb4c6f78d70bfee3a48c1ae4ce769c0e4acf0972cb134b4ee'}
-  - {seq: 6, filename: KR6d0144_006.yaml, hash: 'sha256:7ed32ea99a0be89fb7a07f2416a634842cc84b69b1f81a949756b16fa0c9e2f9'}
-  - {seq: 4, filename: KR6d0144_004.yaml, hash: 'sha256:991d51efe79eba9e1f36b8a8d17ce951977b4dbb0471fff9b643faa9605ba283'}
-  - {seq: 5, filename: KR6d0144_005.yaml, hash: 'sha256:a631fb9925d3ba2bb4c6f78d70bfee3a48c1ae4ce769c0e4acf0972cb134b4ee'}
-  - {seq: 6, filename: KR6d0144_006.yaml, hash: 'sha256:7ed32ea99a0be89fb7a07f2416a634842cc84b69b1f81a949756b16fa0c9e2f9'}
-  - {seq: 7, filename: KR6d0144_007.yaml, hash: 'sha256:e6b6d8bb1b2e8dcc7fc50cd0e16f50f84b31c8cda107e6f8783504e7662a33ea'}
-  - {seq: 8, filename: KR6d0144_008.yaml, hash: 'sha256:e8e8aee7e1770dc4eba5b385d3809908aa413ef02efbfd6e2d4a44c5447a854c'}
-  - {seq: 9, filename: KR6d0144_009.yaml, hash: 'sha256:9234bd586f76179ff91ef5c2db3a40c628df6bbf0eb087c2cbffaf970907c7df'}
-  - {seq: 10, filename: KR6d0144_010.yaml, hash: 'sha256:3a9e2d62624eaa3888910e8cff747cd069d054854f6e6efe46c809e252d667b4'}
+  - {seq: 0, filename: KR6d0144_000.yaml, hash: 'sha256:871fffa01f9d7c0c85890cdadf1e6dcc3b959be4ed49f706efe79d0fa4797ba7'}
+  - {seq: 2, filename: KR6d0144_002.yaml, hash: 'sha256:1890f2b0837f7224525b65b68f97d2f2c28cce9672827dfb67338f449a728093'}
+  - {seq: 3, filename: KR6d0144_003.yaml, hash: 'sha256:921ba8aae81962a58e557d15238aea9c4c63dfb0012d6debbcb221c275100b36'}
+  - {seq: 4, filename: KR6d0144_004.yaml, hash: 'sha256:e6f97d71e184a052c635e9bdd42b2fa63e6753f8266603cb3d21c0db299b4c1d'}
+  - {seq: 5, filename: KR6d0144_005.yaml, hash: 'sha256:bf129b381c66adbe448080162a893c28e566cb960443a4feeb1ede16d935eaae'}
+  - {seq: 6, filename: KR6d0144_006.yaml, hash: 'sha256:f50230f642df105a9f0d876295249b6d2f3e16d8c4460e65804081f176b071f0'}
+  - {seq: 7, filename: KR6d0144_007.yaml, hash: 'sha256:428307ec0b449cbc4aacb60a0891d154776179bb810556773003365060838b78'}
+  - {seq: 8, filename: KR6d0144_008.yaml, hash: 'sha256:0b01e2ba72548993f03ec12e20111cf9f558cddb11b68a39c86cdcf9a91575ce'}
+  - {seq: 9, filename: KR6d0144_009.yaml, hash: 'sha256:fe580a8966a7c45c5cd5467e8a4ac13ef04cc5b26daeeba54648b12c6598c108'}
+  - {seq: 10, filename: KR6d0144_010.yaml, hash: 'sha256:bf48583afaf21cf2ef17e0677549a4d1e03b8bc514425d27688cdf289bb73ad5'}
+  - {seq: 11, filename: KR6d0144_011.yaml, hash: 'sha256:d0009d88a538680302d79ee6e5db8da4e37a1cce0e800c9ba90694fa1b28ced7'}
+  - {seq: 12, filename: KR6d0144_012.yaml, hash: 'sha256:aa6e753442b0375c9142101d945393d52782579419379371f701220a64b5a9e2'}
+  - {seq: 13, filename: KR6d0144_013.yaml, hash: 'sha256:66156742ca329ca276848f0b37d5e76f4cad304bad8f8d68409dbc486e2abe64'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0144_000.markers.yaml, hash: 'sha256:7a547e18471ed87936633dffef95e33abdc8f10ecf7451f4174fa90744796419'}
-  - {seq: 2, role: markers, filename: assets/KR6d0144_002.markers.yaml, hash: 'sha256:8158d17fced4df7957612f2e3063799980ac62692dc52e987d53857e59dd60b3'}
-  - {seq: 3, role: markers, filename: assets/KR6d0144_003.markers.yaml, hash: 'sha256:2c451e60acd005b4517be03249b68374474f4aa858cba673876516268cd14db6'}
-  - {seq: 5, role: markers, filename: assets/KR6d0144_005.markers.yaml, hash: 'sha256:432b939d29bdb006d6139a0ebb3f5b2bbcdccb5f0f882580eb91fce14dc8b4de'}
-  - {seq: 6, role: markers, filename: assets/KR6d0144_006.markers.yaml, hash: 'sha256:a4bf86879296dac523873addc73812ef44916ea552abbdff15a81bb9b4c2748b'}
-  - {seq: 4, role: markers, filename: assets/KR6d0144_004.markers.yaml, hash: 'sha256:78f441ca77b0c8e53a48e13a5e201399e4febaca687339034c46bcb2a0d29e64'}
-  - {seq: 7, role: markers, filename: assets/KR6d0144_007.markers.yaml, hash: 'sha256:6d3b5bd6d3868975462b48f495c9cabc38624fe89e44c5f212ad7973fdbce905'}
-  - {seq: 8, role: markers, filename: assets/KR6d0144_008.markers.yaml, hash: 'sha256:49fddb160ed0f7de3c2bd124ee85eb29d453eff2b37b0da325b2e1c095a8b6f7'}
-  - {seq: 9, role: markers, filename: assets/KR6d0144_009.markers.yaml, hash: 'sha256:bed34606d287004498e7ce3db9cd2fabc348467eb66c1cb4fd29d3c3a1b7ec74'}
-  - {seq: 10, role: markers, filename: assets/KR6d0144_010.markers.yaml, hash: 'sha256:6dbff6371cba6f33691c2698fb2a41f177a76c0365ab84b3e1cd060afed872f3'}
+  - {seq: 0, role: markers, filename: assets/KR6d0144_000.markers.yaml, hash: 'sha256:ff8d88b7bbf0843d389c63c12cee1a02346195bd6dde4ec2bcc5d6906d1e07dd'}
+  - {seq: 2, role: markers, filename: assets/KR6d0144_002.markers.yaml, hash: 'sha256:6d06e8f083e6027523be9a028d125bf4334ad78b62a2bd402dd281e28a225e1f'}
+  - {seq: 3, role: markers, filename: assets/KR6d0144_003.markers.yaml, hash: 'sha256:326a66676c235761d6b0d8f0a4322c4f804b6f66cea764a14cfc569aca033ddb'}
+  - {seq: 4, role: markers, filename: assets/KR6d0144_004.markers.yaml, hash: 'sha256:83a9687872590767d2ea5debd8e9793edf8054bda2099e1884c5ccc81193de7e'}
+  - {seq: 5, role: markers, filename: assets/KR6d0144_005.markers.yaml, hash: 'sha256:b7558330e1d671764ae7383feb58b280cd456fbb04dd0508b92800082b6a3da2'}
+  - {seq: 6, role: markers, filename: assets/KR6d0144_006.markers.yaml, hash: 'sha256:f3dcb5dadc0a817b437f01cadac3e8c1122f1db8246f10370fb026fe140b4d22'}
+  - {seq: 7, role: markers, filename: assets/KR6d0144_007.markers.yaml, hash: 'sha256:4df6f5cd9247230e28d68ac74bda9fd0c15bfcdaebcc59c9cf48748f84589400'}
+  - {seq: 8, role: markers, filename: assets/KR6d0144_008.markers.yaml, hash: 'sha256:c389d4a18eb05e7926c2689dd36806ed0c05d8cbc585eb0ea601c01235f85f12'}
+  - {seq: 9, role: markers, filename: assets/KR6d0144_009.markers.yaml, hash: 'sha256:581b5b17fec019c24501e71e879c7e3ae5205e157e9fe9b200f011860983effd'}
+  - {seq: 10, role: markers, filename: assets/KR6d0144_010.markers.yaml, hash: 'sha256:2ff8799633c6e97b6e50420dd0ed2705c07dc697bade196259f9b4b44f0d9649'}
+  - {seq: 11, role: markers, filename: assets/KR6d0144_011.markers.yaml, hash: 'sha256:9c4c6444813fda091e0ecf1882007506f96340d8faa99910b4ddd124b599ca72'}
+  - {seq: 12, role: markers, filename: assets/KR6d0144_012.markers.yaml, hash: 'sha256:3c4a28c60f9c5c13c3f5f42472d9e26a36347321d4416cea0433e5e9da7906d8'}
+  - {seq: 13, role: markers, filename: assets/KR6d0144_013.markers.yaml, hash: 'sha256:2e437a330e19bee6f3337e14cd9484d6c1322b267922de788dddf0e0903a1c54'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6d0144_T_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6d0144_T_000-mulu-1, span: [front, 0, 0]}
   label: 禪波羅蜜序
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 6056
+- ref: {seq: 2, marker_id: KR6d0144_T_001a-juan-start, span: [body, 0, 6056]}
   label: '釋禪波羅蜜次第法門卷第一之
 
     上'
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_001a-mulu-1
-    span:
-    - body
-    - 645
-    - 645
+- ref: {seq: 2, marker_id: KR6d0144_T_001a-mulu-1, span: [body, 645, 645]}
   label: 1 修禪波羅蜜大意
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_001a-mulu-2
-    span:
-    - body
-    - 2489
-    - 2489
+- ref: {seq: 2, marker_id: KR6d0144_T_001a-mulu-2, span: [body, 2489, 2489]}
   label: 2 釋禪波羅蜜名
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_001a-mulu-3
-    span:
-    - body
-    - 4668
-    - 4668
+- ref: {seq: 2, marker_id: KR6d0144_T_001a-mulu-3, span: [body, 4668, 4668]}
   label: 3 明禪波羅蜜門
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6d0144_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 5227
+- ref: {seq: 3, marker_id: KR6d0144_T_001b-juan-start, span: [body, 0, 5227]}
   label: '釋禪波羅蜜次第法門卷第一之
 
     下'
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6d0144_T_001b-mulu-1
-    span:
-    - body
-    - 19
-    - 19
+- ref: {seq: 3, marker_id: KR6d0144_T_001b-mulu-1, span: [body, 19, 19]}
   label: 4 辨禪波羅蜜詮次
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6d0144_T_001b-mulu-2
-    span:
-    - body
-    - 1786
-    - 1786
+- ref: {seq: 3, marker_id: KR6d0144_T_001b-mulu-2, span: [body, 1786, 1786]}
   label: 5 簡禪波羅蜜法心
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_002-juan-start
-    span:
-    - body
-    - 0
-    - 10824
+- ref: {seq: 4, marker_id: KR6d0144_T_002-juan-start, span: [body, 0, 10824]}
   label: 釋禪波羅蜜次第法門卷第二
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_002-mulu-1
-    span:
-    - body
-    - 19
-    - 19
+- ref: {seq: 4, marker_id: KR6d0144_T_002-mulu-1, span: [body, 19, 19]}
   label: 6 分別禪波羅蜜前方便
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0144_T_002-mulu-2
-    span:
-    - body
-    - 19
-    - 19
+- ref: {seq: 4, marker_id: KR6d0144_T_002-mulu-2, span: [body, 19, 19]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0144_T_003a-juan-start
-    span:
-    - body
-    - 0
-    - 7460
+  level: 2
+- ref: {seq: 5, marker_id: KR6d0144_T_003a-juan-start, span: [body, 0, 7460]}
   label: '釋禪波羅蜜次第法門卷第三之
 
     上'
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6d0144_T_003b-juan-start
-    span:
-    - body
-    - 0
-    - 6213
+- ref: {seq: 6, marker_id: KR6d0144_T_003b-juan-start, span: [body, 0, 6213]}
   label: '釋禪波羅蜜次第法門卷第三之
 
     下'
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6d0144_T_004-juan-start
-    span:
-    - body
-    - 0
-    - 10243
+- ref: {seq: 7, marker_id: KR6d0144_T_004-juan-start, span: [body, 0, 10243]}
   label: 釋禪波羅蜜次第法門卷第四
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0144_T_005-juan-start
-    span:
-    - body
-    - 0
-    - 11831
+- ref: {seq: 8, marker_id: KR6d0144_T_005-juan-start, span: [body, 0, 11831]}
   label: 釋禪波羅蜜次第法門卷第五
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0144_T_005-mulu-1
-    span:
-    - body
-    - 19
-    - 19
+- ref: {seq: 8, marker_id: KR6d0144_T_005-mulu-1, span: [body, 19, 19]}
   label: 7 釋禪波羅蜜修證
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0144_T_005-mulu-2
-    span:
-    - body
-    - 19
-    - 19
+- ref: {seq: 8, marker_id: KR6d0144_T_005-mulu-2, span: [body, 19, 19]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6d0144_T_006-juan-start
-    span:
-    - body
-    - 0
-    - 11277
+  level: 2
+- ref: {seq: 9, marker_id: KR6d0144_T_006-juan-start, span: [body, 0, 11277]}
   label: 釋禪波羅蜜次第法門卷第六
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6d0144_T_007-juan-start
-    span:
-    - body
-    - 0
-    - 6924
+- ref: {seq: 10, marker_id: KR6d0144_T_007-juan-start, span: [body, 0, 6924]}
   label: 釋禪波羅蜜次第法門卷第七
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6d0144_T_008-juan-start
-    span:
-    - body
-    - 0
-    - 9315
+- ref: {seq: 11, marker_id: KR6d0144_T_008-juan-start, span: [body, 0, 9315]}
   label: 釋禪波羅蜜次第法門卷第八
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6d0144_T_009-juan-start
-    span:
-    - body
-    - 0
-    - 7461
+- ref: {seq: 12, marker_id: KR6d0144_T_009-juan-start, span: [body, 0, 7461]}
   label: 釋禪波羅蜜次第法門卷第九
   type: juan
   level: 1
-- ref:
-    seq: 10
-    marker_id: KR6d0144_T_010-juan-start
-    span:
-    - body
-    - 0
-    - 11824
+- ref: {seq: 13, marker_id: KR6d0144_T_010-juan-start, span: [body, 0, 11824]}
   label: 釋禪波羅蜜次第法門卷第十
   type: juan
   level: 1
-hash: sha256:a17fe04ffdbd9a880f4996d01d06885c565146686cfa70512e88c14acee68683
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:03b4e880f43a585b8ad1b328dccea3471d06eaecc1b74761994e13156ea957c5
